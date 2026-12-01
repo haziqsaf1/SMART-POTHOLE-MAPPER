@@ -11,6 +11,11 @@ class NotificationService {
   static Future<void> init() async {
     if (kIsWeb) return;
 
+    if (defaultTargetPlatform != TargetPlatform.android &&
+        defaultTargetPlatform != TargetPlatform.iOS) {
+      return;
+    }
+
     const androidSettings = AndroidInitializationSettings(
       '@mipmap/ic_launcher',
     );
@@ -27,12 +32,13 @@ class NotificationService {
 
     await _notificationsPlugin.initialize(initializationSettings);
 
-    // Request notification permission on Android 13+
-    await _notificationsPlugin
-        .resolvePlatformSpecificImplementation<
-          AndroidFlutterLocalNotificationsPlugin
-        >()
-        ?.requestNotificationsPermission();
+    if (defaultTargetPlatform == TargetPlatform.android) {
+      await _notificationsPlugin
+          .resolvePlatformSpecificImplementation<
+            AndroidFlutterLocalNotificationsPlugin
+          >()
+          ?.requestNotificationsPermission();
+    }
   }
 
   static Future<void> showHazardWarning({
@@ -41,6 +47,11 @@ class NotificationService {
     required String body,
   }) async {
     if (kIsWeb) return;
+
+    if (defaultTargetPlatform != TargetPlatform.android &&
+        defaultTargetPlatform != TargetPlatform.iOS) {
+      return;
+    }
 
     // If the user was already alerted about this pothole, skip it
     if (_notifiedHazardIds.contains(hazardId)) return;

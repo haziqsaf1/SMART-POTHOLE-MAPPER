@@ -30,10 +30,7 @@ class DefaultFirebaseOptions {
           'you can reconfigure this by running the FlutterFire CLI again.',
         );
       case TargetPlatform.windows:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for windows - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return windows;
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
@@ -47,33 +44,41 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDkzJ1GLCprdVH7lg_KkDCmtsitiN6Yd6Y',
-    appId: '1:996070840306:android:0a13b0fecd5910d296fd6b',
-    messagingSenderId: '996070840306',
-    projectId: 'map-api-f8110',
-    databaseURL:
-        'https://map-api-f8110-default-rtdb.asia-southeast1.firebasedatabase.app',
-    storageBucket: 'map-api-f8110.firebasestorage.app',
+    apiKey: 'AIzaSyANuyLGJJ__q6tdf2bQEyYfRgtjrmng6po',
+    appId: '1:212092237593:android:ad8ea7eb4473875bfdf788',
+    messagingSenderId: '212092237593',
+    projectId: 'map-api-ff85f',
+    databaseURL: 'https://map-api-ff85f-default-rtdb.asia-southeast1.firebasedatabase.app',
+    storageBucket: 'map-api-ff85f.firebasestorage.app',
   );
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyA4drFYuE3V4Kf0YFruJStrSNLaIjZoAGk',
-    appId: '1:996070840306:ios:642971ecab56ca9e96fd6b',
-    messagingSenderId: '996070840306',
-    projectId: 'map-api-f8110',
-    databaseURL:
-        'https://map-api-f8110-default-rtdb.asia-southeast1.firebasedatabase.app',
-    storageBucket: 'map-api-f8110.firebasestorage.app',
+    apiKey: 'AIzaSyBoFvfWzpANiJnH59DkyZFQgmmc-kgEnr8',
+    appId: '1:212092237593:ios:8484ab132b511c65fdf788',
+    messagingSenderId: '212092237593',
+    projectId: 'map-api-ff85f',
+    databaseURL: 'https://map-api-ff85f-default-rtdb.asia-southeast1.firebasedatabase.app',
+    storageBucket: 'map-api-ff85f.firebasestorage.app',
     iosBundleId: 'com.example.mainAppSpm',
   );
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyD4B6IJMiujBAgHtUhSndbRwIwdXBGtAQ0',
-    appId: '1:996070840306:web:8816065228710c4c96fd6b',
-    messagingSenderId: '996070840306',
-    projectId: 'map-api-f8110',
-    authDomain: 'map-api-f8110.firebaseapp.com',
-    databaseURL:
-        'https://map-api-f8110-default-rtdb.asia-southeast1.firebasedatabase.app',
-    storageBucket: 'map-api-f8110.firebasestorage.app',
-    measurementId: 'G-S3K2476XFQ',
+    apiKey: 'AIzaSyB-xQ3wUywpHM1zRF8WJIrKWfZ0ysyqGR8',
+    appId: '1:212092237593:web:343e772261b4505afdf788',
+    messagingSenderId: '212092237593',
+    projectId: 'map-api-ff85f',
+    authDomain: 'map-api-ff85f.firebaseapp.com',
+    databaseURL: 'https://map-api-ff85f-default-rtdb.asia-southeast1.firebasedatabase.app',
+    storageBucket: 'map-api-ff85f.firebasestorage.app',
+    measurementId: 'G-LRFE1FJNCJ',
+  );
+
+  static const FirebaseOptions windows = FirebaseOptions(
+    apiKey: 'AIzaSyB-xQ3wUywpHM1zRF8WJIrKWfZ0ysyqGR8',
+    appId: '1:212092237593:web:634644a1074d5f56fdf788',
+    messagingSenderId: '212092237593',
+    projectId: 'map-api-ff85f',
+    authDomain: 'map-api-ff85f.firebaseapp.com',
+    databaseURL: 'https://map-api-ff85f-default-rtdb.asia-southeast1.firebasedatabase.app',
+    storageBucket: 'map-api-ff85f.firebasestorage.app',
+    measurementId: 'G-1GXTHGMCH0',
   );
 }

@@ -12,7 +12,7 @@ class HazardProximityService {
   List<Map<String, dynamic>> _cachedHazards = [];
 
   /// Initialize location streaming and database syncing
-  void startMonitoring({double warningRadiusMeters = 200.0}) async {
+  Future<void> startMonitoring({double warningRadiusMeters = 200.0}) async {
     if (kIsWeb) return;
 
     // 1. Verify location permissions

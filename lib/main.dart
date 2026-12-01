@@ -15,18 +15,25 @@ import 'features/onsite/main_navigation.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  try {
-    await Firebase.initializeApp(
-      options: DefaultFirebaseOptions.currentPlatform,
-    );
-  } catch (e) {
-    debugPrint('Firebase init error: $e');
-  }
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
 
-  if (!kIsWeb) {
-    await NotificationService.init();
-    final hazardProximityService = HazardProximityService();
-    hazardProximityService.startMonitoring(warningRadiusMeters: 200.0);
+  final isMobile =
+      !kIsWeb &&
+      (defaultTargetPlatform == TargetPlatform.android ||
+          defaultTargetPlatform == TargetPlatform.iOS);
+
+  if (isMobile) {
+    try {
+      await NotificationService.init();
+      final hazardProximityService = HazardProximityService();
+      await hazardProximityService.startMonitoring(
+        warningRadiusMeters: 200.0,
+      );
+    } catch (e) {
+      debugPrint('Mobile service initialization error: $e');
+    }
   }
 
   try {

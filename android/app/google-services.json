@@ -1,22 +1,22 @@
 {
   "project_info": {
-    "project_number": "996070840306",
-    "firebase_url": "https://map-api-f8110-default-rtdb.asia-southeast1.firebasedatabase.app",
-    "project_id": "map-api-f8110",
-    "storage_bucket": "map-api-f8110.firebasestorage.app"
+    "project_number": "212092237593",
+    "firebase_url": "https://map-api-ff85f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "map-api-ff85f",
+    "storage_bucket": "map-api-ff85f.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:996070840306:android:0a13b0fecd5910d296fd6b",
+        "mobilesdk_app_id": "1:212092237593:android:b42f712cafb7b2a0fdf788",
         "android_client_info": {
-          "package_name": "com.example.main_app_spm"
+          "package_name": "com.android.application"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDkzJ1GLCprdVH7lg_KkDCmtsitiN6Yd6Y"
+          "current_key": "AIzaSyANuyLGJJ__q6tdf2bQEyYfRgtjrmng6po"
         }
       ],
       "services": {
@@ -27,15 +27,15 @@
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:996070840306:android:5e74c2af6df43d2d96fd6b",
+        "mobilesdk_app_id": "1:212092237593:android:ad8ea7eb4473875bfdf788",
         "android_client_info": {
-          "package_name": "com.example.maps_api"
+          "package_name": "com.example.main_app_spm"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDkzJ1GLCprdVH7lg_KkDCmtsitiN6Yd6Y"
+          "current_key": "AIzaSyANuyLGJJ__q6tdf2bQEyYfRgtjrmng6po"
         }
       ],
       "services": {

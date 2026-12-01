@@ -942,16 +942,6 @@ class _RepairDetailSheetState extends State<_RepairDetailSheet>
                                 ).colorScheme.outlineVariant,
                               ),
                               _specRow(context, 'DETECTED', formattedDate),
-                              Divider(
-                                color: Theme.of(
-                                  context,
-                                ).colorScheme.outlineVariant,
-                              ),
-                              _specRow(
-                                context,
-                                'CONFIDENCE',
-                                '${hazard.priorityScore?.toString() ?? '-'}%',
-                              ),
                             ],
                           ),
                         ),
